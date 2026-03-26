@@ -1,0 +1,41 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+body,
+ul,
+li,
+p {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  border: none;
+  color: #595959;
+}
+
+body {
+  font-family: 'Raleway', sans-serif;
+  background-color: #fff;
+  font-weight: 400;
+  font-size: 15px;
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background-color: none;
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: #fff;
+    border-radius: 10px;
+    width: 10px;
+    height: 50px;
+  }
+}

@@ -1,0 +1,77 @@
+.modal__wrapper {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  .modal__back {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #000000;
+    z-index: 1;
+    opacity: 0.5;
+  }
+  .modal__succes {
+    display: block;
+    position: relative;
+    z-index: 2;
+    width: 400px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 0 0 20px 0;
+    h2 {
+      text-align: center;
+    }
+  }
+  .modal__window {
+    display: block;
+    position: relative;
+    z-index: 3;
+    width: 400px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #e2f2ff;
+    border-radius: 15px;
+    padding: 0 0 20px 0;
+    @media screen and (max-width: 430px) {
+      width: 95%;
+    }
+    h2 {
+      display: block;
+      text-align: center;
+      padding: 20px 0;
+    }
+    button {
+      width: 100px;
+      height: 25px;
+      margin: 10px auto;
+      display: block;
+      border-radius: 10px;
+      border: none;
+      background-color: #2196f3;
+      color: #fff;
+      cursor: pointer;
+    }
+    .label {
+      display: block;
+      margin: 10px 10px 2px 30px;
+      color: #595959;
+    }
+    .input {
+      display: block;
+      position: relative;
+      width: 80%;
+      height: 20px;
+      margin: 10px auto;
+    }
+  }
+}

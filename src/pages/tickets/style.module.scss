@@ -1,0 +1,249 @@
+.ticketsWrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: #b6bbff;
+  display: flex;
+  height: 100vh;
+  .currenciesBackground {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+    background-color: #000;
+    opacity: 0.5;
+  }
+  &__setups {
+    position: relative;
+    width: 25%;
+    margin: 30px 0 30px 30px;
+    height: max-content;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 5px 3px 3px #aaaaaa;
+
+    @media screen and (max-width: 822px) {
+      position: absolute;
+      top: 0;
+      left: -100%;
+      z-index: 3;
+      width: 80%;
+      height: 90%;
+      transition: all 0.5s ease-out;
+    }
+    .currenciesWrapper {
+      width: fit-content;
+      margin: 20px auto;
+      &__btn {
+        width: 60px;
+        height: 25px;
+        background-color: #fff;
+        border: 1px solid #2196f3;
+        cursor: pointer;
+        color: #2196f3;
+        &:hover {
+          background-color: #2196f3;
+          color: #fff;
+        }
+      }
+      .active {
+        background-color: #2196f3;
+        color: #fff;
+      }
+    }
+    .transferWrapper {
+      margin: 10px;
+      p {
+        font-size: 13px;
+        color: #555;
+      }
+      &__label {
+        display: block;
+        margin: 10px 0 20px 0;
+        color: #555;
+        font-size: 15px;
+        &:hover {
+          background-color: #edf7ff;
+        }
+        cursor: pointer;
+        .checkbox {
+          margin: 0 5px;
+        }
+      }
+    }
+  }
+  .activeMenu {
+    display: block;
+    left: 0%;
+  }
+  &__ticketList {
+    position: relative;
+    width: 75%;
+    margin: 30px;
+    height: 90%;
+    overflow: scroll;
+    overflow-x: hidden;
+    @media screen and (max-width: 822px) {
+      width: 100%;
+    }
+    .openMenu {
+      display: none;
+      margin: 0 0 10px 25px;
+      width: 70px;
+      height: 25px;
+      background-color: #e1dfff;
+      border-radius: 10px;
+      border: 3px solid #fff;
+      cursor: pointer;
+      @media screen and (max-width: 822px) {
+        display: block;
+      }
+    }
+
+    .ticketWrapper {
+      width: 90%;
+      border-radius: 10px;
+      margin: 0 auto 20px auto;
+      padding: 10px;
+      background-color: #fff;
+      display: flex;
+      overflow: hidden;
+      box-shadow: 5px 3px 3px #aaaaaa;
+      flex-wrap: wrap;
+      &__logo {
+        position: relative;
+        width: 30%;
+        @media screen and (max-width: 500px) {
+          width: 100%;
+        }
+        img {
+          width: 80%;
+          margin: 10px auto;
+          position: relative;
+          display: block;
+          @media screen and (max-width: 500px) {
+            width: 20%;
+          }
+        }
+        .buttonBuy {
+          position: relative;
+          width: 70%;
+          margin: 5px auto;
+          padding: 3px;
+          border-radius: 10px;
+          cursor: pointer;
+          background-color: #ff9227;
+          @media screen and (max-width: 500px) {
+            width: 30%;
+          }
+          p {
+            text-align: center;
+            color: #fff;
+            @media screen and (max-width: 500px) {
+              font-size: 12px;
+            }
+          }
+        }
+      }
+      &__departure {
+        position: relative;
+        width: 25%;
+        @media screen and (max-width: 500px) {
+          width: 40%;
+        }
+        .departureTime {
+          font-size: 30px;
+          text-align: center;
+          color: #000;
+          @media screen and (max-width: 500px) {
+            font-size: 20px;
+          }
+        }
+        .departureName {
+          font-size: 13px;
+          margin: 5px 0;
+          text-align: center;
+          @media screen and (max-width: 500px) {
+            font-size: 10px;
+          }
+        }
+        .departureDate {
+          font-size: 16px;
+          text-align: center;
+          @media screen and (max-width: 500px) {
+            font-size: 13px;
+          }
+        }
+      }
+      &__arrival {
+        position: relative;
+        width: 25%;
+        @media screen and (max-width: 500px) {
+          width: 40%;
+        }
+        .arrivalTime {
+          font-size: 30px;
+          text-align: center;
+          color: #000;
+          @media screen and (max-width: 500px) {
+            font-size: 20px;
+          }
+        }
+        .arrivalName {
+          font-size: 13px;
+          margin: 5px 0;
+          text-align: center;
+          @media screen and (max-width: 500px) {
+            font-size: 10px;
+          }
+        }
+        .arrivalDate {
+          font-size: 16px;
+          text-align: center;
+          @media screen and (max-width: 500px) {
+            font-size: 13px;
+          }
+        }
+      }
+      .stopsWrapper {
+        width: 20%;
+        p {
+          text-align: center;
+          @media screen and (max-width: 500px) {
+            font-size: 10px;
+          }
+        }
+        .arrow {
+          display: block;
+          position: relative;
+          width: 70%;
+          height: 1px;
+          background-color: #a5a5a5;
+          margin: 10px auto;
+          &::before {
+            content: '';
+            position: absolute;
+            top: -7px;
+            right: 4px;
+            transform: rotate3d(1, 1, 1, 280deg);
+            width: 2px;
+            height: 10px;
+            background-color: #a5a5a5;
+          }
+          &::after {
+            content: '';
+            position: absolute;
+            top: -2px;
+            right: 4px;
+            transform: rotate3d(1, 1, 1, 177deg);
+            width: 2px;
+            height: 10px;
+            background-color: #a5a5a5;
+          }
+        }
+      }
+    }
+  }
+}
