@@ -2,6 +2,12 @@
 
 A flight search application inspired by Aviasales, built using React and Redux-Saga to demonstrate advanced state management and asynchronous data handling.
 
+## Screenshot
+
+![alt text](image-1.png)
+
+![alt text](image.png)
+
 ## Features
 
 - Search and display flight tickets
