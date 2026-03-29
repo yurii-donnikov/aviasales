@@ -1,0 +1,30 @@
+{
+  "tickets": [
+    {
+      "origin": "MOW",
+      "origin_name": "Moscow",
+      "destination": "SPB",
+      "destination_name": "Saint Petersburg",
+      "departure_date": "2026-04-01",
+      "departure_time": "10:00",
+      "arrival_date": "2026-04-01",
+      "arrival_time": "11:30",
+      "carrier": "SU",
+      "stops": 0,
+      "price": 120
+    },
+    {
+      "origin": "MOW",
+      "origin_name": "Moscow",
+      "destination": "KZN",
+      "destination_name": "Kazan",
+      "departure_date": "2026-04-02",
+      "departure_time": "12:00",
+      "arrival_date": "2026-04-02",
+      "arrival_time": "14:00",
+      "carrier": "S7",
+      "stops": 1,
+      "price": 90
+    }
+  ]
+}
